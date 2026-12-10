@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YUGAM — Make Your Next Era | Jaipur Growth Agency &amp; Tech Venture</title>
+  <meta name="description" content="YUGAM is a Jaipur, Rajasthan-based business growth agency, consultancy, and technology product venture combining strategy, creative content, and digital technology." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 0. Sticky Scroll-Morphing Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top" aria-label="YUGAM Home">
+        <svg width="136" height="28" viewBox="0 0 156 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 3H8.5L14 14.5L19.5 3H26L17 20V29H11V20L2 3Z" fill="#FFFFFF"/>
+          <path d="M32 3H38V19C38 22.3 40.2 24.3 43.5 24.3C46.8 24.3 49 22.3 49 19V3H55V19.2C55 25.6 50.3 29.6 43.5 29.6C36.7 29.6 32 25.6 32 19.2V3Z" fill="#4752A2"/>
+          <path d="M75.5 2.5C80.5 2.5 84.3 4.6 86.3 8.1L81.2 11C80 9 78 7.9 75.4 7.9C70.9 7.9 67.8 11.2 67.8 16C67.8 20.9 70.9 24.2 75.5 24.2C79.4 24.2 81.9 22.1 82.4 19H75.2V14.2H88.3V17C88.3 24.7 83.2 29.6 75.4 29.6C67.4 29.6 61.6 24.1 61.6 16C61.6 7.9 67.5 2.5 75.5 2.5Z" fill="#FFFFFF"/>
+          <path d="M105.5 2.5L119.5 29H112.8L105.5 14.2L98.2 29H91.5L105.5 2.5Z" fill="#4752A2"/>
+          <path d="M105.5 21.5L109.2 29H101.8L105.5 21.5Z" fill="#FFFFFF"/>
+          <path d="M125 3H132.5L139.5 18.8L146.5 3H154V29H148.2V13.2L141.4 27.6H137.6L130.8 13.2V29H125V3Z" fill="#FFFFFF"/>
+        </svg>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#ventures">Ventures</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <button class="btn btn--nav js-open-modal" type="button">Contact Us &gt;</button>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileDrawer">☰</button>
+    </div>
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <ul class="mobile-drawer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#ventures">Ventures</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <button class="btn btn--royal js-open-modal" type="button" style="width:100%;">Contact Us &gt;</button>
+    </nav>
+  </header>
+
+  <!-- 1. Hero (#4752A2 60% Anchor) + Jharokha Arch + Auto-Rotating Circular Orbit -->
+  <section class="hero" id="top">
+    <div class="hero-arch-bg" aria-hidden="true">
+      <svg viewBox="0 0 1440 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M400 780V340C400 270 458 255 488 215C518 175 560 165 602 135C644 105 684 75 720 45C756 75 796 105 838 135C880 165 922 175 952 215C982 255 1040 270 1040 340V780" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+        <path d="M430 780V355C430 295 480 280 508 245C536 210 574 200 610 172C646 144 686 116 720 88C754 116 794 144 830 172C866 200 904 210 932 245C960 280 1010 295 1010 355V780" stroke="#1C1C38" stroke-opacity="0.34" stroke-width="1.5"/>
+        <path d="M0 780H180V530C180 490 212 460 242 440C212 410 176 380 136 360C96 380 60 410 30 440V530H0V780Z" fill="#1C1C38" fill-opacity="0.14" stroke="#1C1C38" stroke-opacity="0.28" stroke-width="1.5"/>
+        <path d="M1440 780H1260V530C1260 490 1228 460 1198 440C1228 410 1264 380 1304 360C1344 380 1380 410 1410 440V530H1440V780Z" fill="#1C1C38" fill-opacity="0.14" stroke="#1C1C38" stroke-opacity="0.28" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <svg class="floral-ornament hero-floral-left" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="5" stroke="#FFFFFF" stroke-width="1.5"/><path d="M28 4C31 12 31 18 28 22C25 18 25 12 28 4ZM28 52C31 44 31 38 28 34C25 38 25 44 28 52ZM4 28C12 25 18 25 22 28C18 31 12 31 4 28ZM52 28C44 25 38 25 34 28C38 31 44 31 52 28Z" stroke="#FFFFFF" stroke-width="1.4"/>
+    </svg>
+    <svg class="floral-ornament floral-ornament--fast hero-floral-right" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="5" stroke="#FFFFFF" stroke-width="1.5"/><path d="M28 4C31 12 31 18 28 22C25 18 25 12 28 4ZM28 52C31 44 31 38 28 34C25 38 25 44 28 52ZM4 28C12 25 18 25 22 28C18 31 12 31 4 28ZM52 28C44 25 38 25 34 28C38 31 44 31 52 28Z" stroke="#FFFFFF" stroke-width="1.4"/>
+    </svg>
+
+    <div class="container hero-content">
+      <h1>MAKE YOUR NEXT ERA.</h1>
+      <p class="hero-sub">Strategy, creative content, and digital technology working together so your business moves forward with confidence.</p>
+      <div class="hero-actions">
+        <a class="btn btn--white" href="#services">Explore Services</a>
+        <button class="btn btn--outline-light js-open-modal" type="button">Start a Project &gt;</button>
+      </div>
+    </div>
+
+    <!-- Auto-Rotating 6-Service Circular Orbit Wheel -->
+    <div class="orbit-stage">
+      <div class="orbit-active-title">
+        <button class="orbit-step-btn" type="button" id="orbitPrev" aria-label="Previous service">&larr;</button>
+        <span class="orbit-title-text" id="orbitTitle">Web &amp; Tech Development</span>
+        <button class="orbit-step-btn" type="button" id="orbitNext" aria-label="Next service">&rarr;</button>
+      </div>
+      <div class="orbit-wheel-wrap" id="orbitWheel">
+        <div class="orbit-ring" id="orbitRing"></div>
+        <div class="orbit-center">
+          <svg width="128" height="26" viewBox="0 0 156 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="YUGAM">
+            <path d="M2 3H8.5L14 14.5L19.5 3H26L17 20V29H11V20L2 3Z" fill="#FFFFFF"/>
+            <path d="M32 3H38V19C38 22.3 40.2 24.3 43.5 24.3C46.8 24.3 49 22.3 49 19V3H55V19.2C55 25.6 50.3 29.6 43.5 29.6C36.7 29.6 32 25.6 32 19.2V3Z" fill="#4752A2"/>
+            <path d="M75.5 2.5C80.5 2.5 84.3 4.6 86.3 8.1L81.2 11C80 9 78 7.9 75.4 7.9C70.9 7.9 67.8 11.2 67.8 16C67.8 20.9 70.9 24.2 75.5 24.2C79.4 24.2 81.9 22.1 82.4 19H75.2V14.2H88.3V17C88.3 24.7 83.2 29.6 75.4 29.6C67.4 29.6 61.6 24.1 61.6 16C61.6 7.9 67.5 2.5 75.5 2.5Z" fill="#FFFFFF"/>
+            <path d="M105.5 2.5L119.5 29H112.8L105.5 14.2L98.2 29H91.5L105.5 2.5Z" fill="#4752A2"/>
+            <path d="M105.5 21.5L109.2 29H101.8L105.5 21.5Z" fill="#FFFFFF"/>
+            <path d="M125 3H132.5L139.5 18.8L146.5 3H154V29H148.2V13.2L141.4 27.6H137.6L130.8 13.2V29H125V3Z" fill="#FFFFFF"/>
+          </svg>
+          <span class="orbit-center-rule" aria-hidden="true"></span>
+          <span class="orbit-center-tagline">MAKE YOUR NEXT ERA</span>
+        </div>
+        <button class="orbit-badge is-active" type="button" data-idx="0">
+          <span class="orbit-badge-inner">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 9L4 12L8 15M16 9L20 12L16 15M13 7L11 17" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Web &amp; Tech</span>
+          </span>
+        </button>
+        <button class="orbit-badge" type="button" data-idx="1">
+          <span class="orbit-badge-inner">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17L10 11L14 15L20 8M15 8H20V13" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Ads &amp; SEO</span>
+          </span>
+        </button>
+        <button class="orbit-badge" type="button" data-idx="2">
+          <span class="orbit-badge-inner">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L19 8.5V15.5L12 21L5 15.5V8.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            <span>Branding</span>
+          </span>
+        </button>
+        <button class="orbit-badge" type="button" data-idx="3">
+          <span class="orbit-badge-inner">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8V12L14.8 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Consultancy</span>
+          </span>
+        </button>
+        <button class="orbit-badge" type="button" data-idx="4">
+          <span class="orbit-badge-inner">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M15 10L20 7V17L15 14V10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            <span>Video &amp; Photo</span>
+          </span>
+        </button>
+        <button class="orbit-badge" type="button" data-idx="5">
+          <span class="orbit-badge-inner">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="3" stroke="currentColor" stroke-width="2"/><path d="M8 20H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Social Media</span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-scallop" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none" fill="none">
+        <path d="M0 32C60 0 120 0 180 32C240 0 300 0 360 32C420 0 480 0 540 32C600 0 660 0 720 32C780 0 840 0 900 32C960 0 1020 0 1080 32C1140 0 1200 0 1260 32C1320 0 1380 0 1440 32V64H0V32Z" fill="#FFFFFF"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 2. Brand Essence & 3 Roles -->
+  <section class="sec-white about-sec" id="about">
+    <svg class="floral-ornament sec-floral-tr" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="5" stroke="#4752A2" stroke-width="1.5"/><path d="M28 4C31 12 31 18 28 22C25 18 25 12 28 4ZM28 52C31 44 31 38 28 34C25 38 25 44 28 52ZM4 28C12 25 18 25 22 28C18 31 12 31 4 28ZM52 28C44 25 38 25 34 28C38 31 44 31 52 28Z" stroke="#4752A2" stroke-width="1.4"/>
+    </svg>
+    <div class="container">
+      <div class="sec-header">
+        <span class="subhead-yi">A new-age mindset for business growth.</span>
+        <h2 class="section-title">Your business stays at the centre.</h2>
+        <p class="sec-desc">Inspired by the Sanskrit word <em>Yug</em> (an era), YUGAM brings digital marketing, creative content, strategy, and practical technology together.</p>
+      </div>
+      <div class="ua-grid">
+        <div class="ua-card">
+          <div class="ua-mark">U</div>
+          <div>
+            <h3>You &amp; Your Business</h3>
+            <p>The client, their vision, and business goals stay at the centre of every move.</p>
+          </div>
+        </div>
+        <div class="ua-card">
+          <div class="ua-mark">A</div>
+          <div>
+            <h3>Upward Growth</h3>
+            <p>The rising pointed A symbolises steady progress, transformation, and next-level scale.</p>
+          </div>
+        </div>
+      </div>
+      <div class="roles-strip">
+        <div class="role-item"><h4>Agency</h4><p>Social media, creative production, advertising &amp; websites.</p></div>
+        <div class="role-item"><h4>Consultancy</h4><p>Business assessment, positioning &amp; practical growth strategy.</p></div>
+        <div class="role-item"><h4>Product Venture</h4><p>Designing and developing software for defined sectors.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. What We Do — Interactive Feature Slider w/ Elongating Dash Pagination -->
+  <section class="sec-white" style="padding-top: 24px;">
+    <div class="container">
+      <div class="sec-header">
+        <span class="subhead-yi">Connected capabilities built for steady momentum.</span>
+        <h2 class="section-title">What We Do</h2>
+      </div>
+      <div class="slider-viewport" id="whatWeDoSlider">
+        <div class="slider-track" id="whatWeDoTrack">
+          <div class="slide-item">
+            <div class="slide-num" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M8 21H16M12 18V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <div class="slide-body">
+              <h3>Digital Presence &amp; Social Media</h3>
+              <p>Consistent Instagram and Facebook communication built around planned content calendars and clear visual design.</p>
+              <ul class="slide-checks">
+                <li>Social media account creation &amp; setup</li>
+                <li>Instagram &amp; Facebook page management</li>
+                <li>Content planning &amp; posting coordination</li>
+                <li>Creative designing for brand communication</li>
+              </ul>
+            </div>
+          </div>
+          <div class="slide-item">
+            <div class="slide-num" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" fill="none"><path d="M15 10L20 7V17L15 14V10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="3" y="6" width="12" height="12" rx="2.5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div class="slide-body">
+              <h3>Video, Photography &amp; Content Production</h3>
+              <p>Reels, promotional shoots, product photography, and crisp post-production tailored for campaigns and launches.</p>
+              <ul class="slide-checks">
+                <li>Reels &amp; promotional video shooting</li>
+                <li>Video editing &amp; post-production</li>
+                <li>Photography &amp; product shoots</li>
+                <li>Launch &amp; ongoing brand campaign assets</li>
+              </ul>
+            </div>
+          </div>
+          <div class="slide-item">
+            <div class="slide-num" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" fill="none"><path d="M4 17L10 11L14 15L20 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8H20V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="slide-body">
+              <h3>Digital Advertising &amp; Visibility</h3>
+              <p>Targeted Meta and Google Ads paired with search engine optimisation (SEO) and transparent scope-based review.</p>
+              <ul class="slide-checks">
+                <li>Meta Ads across Facebook &amp; Instagram</li>
+                <li>Google Ads campaign support</li>
+                <li>Search engine optimisation (SEO)</li>
+                <li>Audience targeting &amp; performance review</li>
+              </ul>
+            </div>
+          </div>
+          <div class="slide-item">
+            <div class="slide-num" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15M16 9L20 12L16 15M13 7L11 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="slide-body">
+              <h3>Web &amp; Technology Development</h3>
+              <p>Fast, responsive business websites, e-commerce builds, landing pages, and workflow-tailored web solutions.</p>
+              <ul class="slide-checks">
+                <li>Business website design &amp; development</li>
+                <li>E-commerce website development</li>
+                <li>Conversion-focused landing pages</li>
+                <li>Workflow-tailored web solutions</li>
+              </ul>
+            </div>
+          </div>
+          <div class="slide-item">
+            <div class="slide-num" aria-hidden="true"><svg width="42" height="42" viewBox="0 0 24 24" fill="none"><path d="M12 3L19 8.5V15.5L12 21L5 15.5V8.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <div class="slide-body">
+              <h3>Branding &amp; Business Growth</h3>
+              <p>Clear identity systems, logo design, creative direction, and practical consultancy aligned to your business stage.</p>
+              <ul class="slide-checks">
+                <li>Branding &amp; logo design</li>
+                <li>Business consultancy &amp; growth strategy</li>
+                <li>Digital communication &amp; creative direction</li>
+                <li>Stage-appropriate practical recommendations</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-pagination" id="dashDots" aria-label="Slider pagination">
+        <button class="dash-btn is-active" type="button" data-slide="0" aria-label="Slide 1"></button>
+        <button class="dash-btn" type="button" data-slide="1" aria-label="Slide 2"></button>
+        <button class="dash-btn" type="button" data-slide="2" aria-label="Slide 3"></button>
+        <button class="dash-btn" type="button" data-slide="3" aria-label="Slide 4"></button>
+        <button class="dash-btn" type="button" data-slide="4" aria-label="Slide 5"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Numbered Service Rows w/ Floating Cursor-Tracking Preview -->
+  <section class="sec-white" id="services">
+    <div class="container">
+      <div class="sec-header">
+        <span class="subhead-yi">Practical services tailored to your stage.</span>
+        <h2 class="section-title">Five Pillars Built to Work Together</h2>
+      </div>
+      <div class="service-rows" id="serviceRows">
+        <div class="service-row" data-tag="SOCIAL MEDIA" data-caption="Account setup, Instagram & Facebook calendars, and cohesive creative systems.">
+          <div class="service-row-left"><span class="service-row-num">01.</span><span class="service-row-title">Digital Presence &amp; Social Media</span></div>
+          <div class="service-row-bullets">+ Account setup &amp; Instagram/Facebook management<br>+ Content planning, page optimisation &amp; social creatives</div>
+          <div class="service-row-badge">&nearr;</div>
+        </div>
+        <div class="service-row" data-tag="VIDEO & PHOTO" data-caption="Reels, studio product shoots, and crisp post-production storytelling.">
+          <div class="service-row-left"><span class="service-row-num">02.</span><span class="service-row-title">Video, Photo &amp; Content Production</span></div>
+          <div class="service-row-bullets">+ Reels &amp; promotional video shooting &amp; editing<br>+ Product photography &amp; launch campaign assets</div>
+          <div class="service-row-badge">&nearr;</div>
+        </div>
+        <div class="service-row" data-tag="ADS & SEO" data-caption="Meta Ads, Google Ads support, and search engine visibility reviews.">
+          <div class="service-row-left"><span class="service-row-num">03.</span><span class="service-row-title">Digital Advertising &amp; Visibility</span></div>
+          <div class="service-row-bullets">+ Meta Ads &amp; Google Ads campaign support<br>+ Search engine optimisation (SEO) &amp; performance review</div>
+          <div class="service-row-badge">&nearr;</div>
+        </div>
+        <div class="service-row" data-tag="WEB & TECH" data-caption="Custom business websites, e-commerce platforms, and operational web apps.">
+          <div class="service-row-left"><span class="service-row-num">04.</span><span class="service-row-title">Web &amp; Technology Development</span></div>
+          <div class="service-row-bullets">+ Business websites, e-commerce &amp; landing pages<br>+ Web solutions tailored to operational workflows</div>
+          <div class="service-row-badge">&nearr;</div>
+        </div>
+        <div class="service-row" data-tag="BRANDING" data-caption="Identity design, creative direction, and practical growth consultancy.">
+          <div class="service-row-left"><span class="service-row-num">05.</span><span class="service-row-title">Branding &amp; Business Growth</span></div>
+          <div class="service-row-bullets">+ Brand identity, logo design &amp; creative direction<br>+ Practical business consultancy &amp; growth strategy</div>
+          <div class="service-row-badge">&nearr;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Cursor Preview Tooltip -->
+  <div class="floating-preview" id="floatingPreview" aria-hidden="true">
+    <div class="floating-preview-card">
+      <span id="fpTag">SERVICE PREVIEW</span>
+      <strong id="fpCaption">On-location shoot &amp; post-production preview</strong>
+    </div>
+  </div>
+
+  <!-- 5. Our Services — 3-Slot Center-Focused Jharokha Carousel -->
+  <section class="sec-soft">
+    <div class="container">
+      <div class="sec-header">
+        <span class="subhead-yi">Clear execution from strategy to launch.</span>
+        <h2 class="section-title">Tailored Growth Across Channels</h2>
+      </div>
+      <div class="jharokha-carousel-wrap" id="jharokhaCarousel">
+        <button class="carousel-arrow" type="button" id="jPrev" aria-label="Previous service">&lt;</button>
+        <div class="jharokha-stage" id="jStage">
+          <div class="j-card" data-idx="0">
+            <div class="j-card-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M8 21H16M12 18V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Social Media Presence</h3>
+            <p>Consistent Instagram &amp; Facebook communication with creative planning and posting.</p>
+          </div>
+          <div class="j-card" data-idx="1">
+            <div class="j-card-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M15 10L20 7V17L15 14V10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="3" y="6" width="12" height="12" rx="2.5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <h3>Video &amp; Photo Production</h3>
+            <p>Reels, promotional shoots, product photography, and clean post-production editing.</p>
+          </div>
+          <div class="j-card" data-idx="2">
+            <div class="j-card-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 17L10 11L14 15L20 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8H20V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Digital Ads &amp; SEO</h3>
+            <p>Meta Ads, Google Ads support, and search engine optimisation for measurable reach.</p>
+          </div>
+          <div class="j-card is-center" data-idx="3">
+            <div class="j-card-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15M16 9L20 12L16 15M13 7L11 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Web &amp; Tech Development</h3>
+            <p>High-performing business websites, e-commerce stores, and tailored workflow tools.</p>
+          </div>
+          <div class="j-card" data-idx="4">
+            <div class="j-card-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3L19 8.5V15.5L12 21L5 15.5V8.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <h3>Branding &amp; Growth Strategy</h3>
+            <p>Identity design, creative direction, and practical business growth consultancy.</p>
+          </div>
+        </div>
+        <button class="carousel-arrow" type="button" id="jNext" aria-label="Next service">&gt;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Our Approach & Process -->
+  <section class="sec-white" id="process">
+    <svg class="floral-ornament floral-ornament--fast sec-floral-tr" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="5" stroke="#4752A2" stroke-width="1.5"/><path d="M28 4C31 12 31 18 28 22C25 18 25 12 28 4ZM28 52C31 44 31 38 28 34C25 38 25 44 28 52ZM4 28C12 25 18 25 22 28C18 31 12 31 4 28ZM52 28C44 25 38 25 34 28C38 31 44 31 52 28Z" stroke="#4752A2" stroke-width="1.4"/>
+    </svg>
+    <div class="container">
+      <div class="process-split">
+        <div class="process-sticky" id="processSticky">
+          <span class="subhead-yi">Understand. Shape. Move Forward.</span>
+          <h2 class="section-title">Turning Ambition Into Action</h2>
+          <p class="sec-desc">Every engagement starts by understanding your business first, recommending a practical scope, and agreeing on clear expectations before execution.</p>
+          <svg width="320" height="140" viewBox="0 0 320 140" fill="none" aria-hidden="true">
+            <path class="process-arch-stroke" d="M16 132H304" stroke="#4752A2" stroke-width="1.5"/>
+            <path class="process-arch-stroke" d="M40 132V82C40 65 56 54 70 40C84 54 100 65 100 82V132" stroke="#4752A2" stroke-width="1.5"/>
+            <path class="process-arch-stroke" d="M120 132V56C120 34 142 22 160 8C178 22 200 34 200 56V132" stroke="#1C1C38" stroke-width="1.6"/>
+            <path class="process-arch-stroke" d="M144 132V86C144 74 152 66 160 58C168 66 176 74 176 86V132" stroke="#4752A2" stroke-width="1.4"/>
+            <path class="process-arch-stroke" d="M220 132V82C220 65 236 54 250 40C264 54 280 65 280 82V132" stroke="#4752A2" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="process-grid" id="processGrid">
+          <div class="scallop-badge"><span class="scallop-num" data-target="1">01</span><h3>Understand</h3><p>Learn business, audience &amp; goals</p></div>
+          <div class="scallop-badge"><span class="scallop-num" data-target="2">02</span><h3>Analyse</h3><p>Review digital presence &amp; gaps</p></div>
+          <div class="scallop-badge"><span class="scallop-num" data-target="3">03</span><h3>Plan</h3><p>Propose scope, timeline &amp; estimate</p></div>
+          <div class="scallop-badge"><span class="scallop-num" data-target="4">04</span><h3>Create &amp; Execute</h3><p>Coordinated shoots, ads &amp; builds</p></div>
+          <div class="scallop-badge"><span class="scallop-num" data-target="5">05</span><h3>Review</h3><p>Collect feedback &amp; refine outputs</p></div>
+          <div class="scallop-badge"><span class="scallop-num" data-target="6">06</span><h3>Report &amp; Improve</h3><p>Periodic updates &amp; next cycle</p></div>
+        </div>
+      </div>
+      <div class="why-pills">
+        <span class="why-pill">Connected Capabilities</span>
+        <span class="why-pill">Business-First Thinking</span>
+        <span class="why-pill">Direct Communication</span>
+        <span class="why-pill">Value-Conscious Delivery</span>
+        <span class="why-pill">Long-Term Orientation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 & 8. Industries We Aim to Serve + Technology Products (#4752A2 60%) -->
+  <section class="sec-royal" id="ventures">
+    <div class="container">
+      <div class="sec-header">
+        <span class="subhead-yi subhead-yi--light">Built for local and emerging organisations.</span>
+        <h2 class="section-title">Industries We Aim to Serve</h2>
+      </div>
+      <div class="ind-grid">
+        <div class="ind-card"><h3>Food &amp; Hospitality</h3><p>Cafes, restaurants, sweet shops &amp; food businesses.</p></div>
+        <div class="ind-card"><h3>Retail &amp; Lifestyle</h3><p>Clothing stores, mobile shops &amp; jewellery businesses.</p></div>
+        <div class="ind-card"><h3>Professional &amp; Tech</h3><p>Cybersecurity &amp; specialist service providers.</p></div>
+        <div class="ind-card"><h3>Local &amp; Emerging</h3><p>Owner-led businesses seeking structured growth.</p></div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Social Media</span><span>&bull;</span><span>Reels &amp; Product Shoots</span><span>&bull;</span><span>Meta &amp; Google Ads</span><span>&bull;</span><span>Search Engine Optimisation</span><span>&bull;</span><span>Web &amp; E-Commerce</span><span>&bull;</span><span>Brand Identity</span><span>&bull;</span><span>Growth Strategy</span><span>&bull;</span>
+          <span>Social Media</span><span>&bull;</span><span>Reels &amp; Product Shoots</span><span>&bull;</span><span>Meta &amp; Google Ads</span><span>&bull;</span><span>Search Engine Optimisation</span><span>&bull;</span><span>Web &amp; E-Commerce</span><span>&bull;</span><span>Brand Identity</span><span>&bull;</span><span>Growth Strategy</span><span>&bull;</span>
+        </div>
+      </div>
+
+      <div class="sec-header">
+        <span class="subhead-yi subhead-yi--light">Solving recurring operational and user needs.</span>
+        <h2 class="section-title">Technology Product Portfolio</h2>
+      </div>
+      <div class="ventures-carousel" id="venturesCarousel">
+        <button class="carousel-arrow carousel-arrow--on-royal" type="button" id="vPrev" aria-label="Previous product">&lt;</button>
+        <div class="ventures-viewport">
+          <div class="ventures-track" id="venturesTrack">
+            <article class="venture-card is-highlighted">
+              <div class="venture-top"><span class="status-pill">Active Development &bull; 2027</span><span class="venture-arrow">&nearr;</span></div>
+              <div class="venture-preview">
+                <strong style="font-size:13px;color:#DCE0FF;">Khaan Paan POS &amp; Kitchen UI</strong>
+                <div class="vp-bar"></div><div class="vp-bar vp-bar--sm"></div>
+              </div>
+              <h3>Khaan Paan</h3>
+              <p>Web-based restaurant &amp; cafe management system bringing POS billing, token &amp; table management, kitchen display workflows, inventory, and analytics together.</p>
+            </article>
+            <article class="venture-card venture-card--light">
+              <div class="venture-top"><span class="status-pill">Planning Stage &bull; 2027</span><span class="venture-arrow">&nearr;</span></div>
+              <div class="venture-preview">
+                <strong style="font-size:13px;color:#4752A2;">Midbench Learning Hub</strong>
+                <div class="vp-bar"></div><div class="vp-bar vp-bar--sm"></div>
+              </div>
+              <h3>Midbench</h3>
+              <p>Planned education platform helping coaching institutes and educators list courses, manage recorded lectures, notes, quizzes, and offline discovery.</p>
+            </article>
+            <article class="venture-card">
+              <div class="venture-top"><span class="status-pill">Early Concept</span><span class="venture-arrow">&nearr;</span></div>
+              <div class="venture-preview">
+                <strong style="font-size:13px;color:#DCE0FF;">Gathbandhan AI Concept</strong>
+                <div class="vp-bar"></div><div class="vp-bar vp-bar--sm"></div>
+              </div>
+              <h3>Gathbandhan AI</h3>
+              <p>Early concept for a serious-relationship discovery platform centred on interest &amp; personality compatibility alongside profile trust and safety controls.</p>
+            </article>
+          </div>
+        </div>
+        <button class="carousel-arrow carousel-arrow--on-royal" type="button" id="vNext" aria-label="Next product">&gt;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Vision & Mission + Brand Reel -->
+  <section class="vision-band">
+    <svg class="floral-ornament sec-floral-bl sec-floral-light" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="5" stroke="#FFFFFF" stroke-width="1.5"/><path d="M28 4C31 12 31 18 28 22C25 18 25 12 28 4ZM28 52C31 44 31 38 28 34C25 38 25 44 28 52ZM4 28C12 25 18 25 22 28C18 31 12 31 4 28ZM52 28C44 25 38 25 34 28C38 31 44 31 52 28Z" stroke="#FFFFFF" stroke-width="1.4"/>
+    </svg>
+    <div class="container">
+      <div class="vision-grid">
+        <div class="vision-inset">
+          <span class="subhead-yi subhead-yi--light">Based in Jaipur, Rajasthan</span>
+          <h2>The next era isn't something you wait for. It is something you shape.</h2>
+          <div class="vm-cols">
+            <div>
+              <span class="subhead-yi subhead-yi--light" style="font-size:17px;">Our Vision</span>
+              <p>A future where every ambition finds direction, every idea finds purpose, and every business finds room to grow.</p>
+            </div>
+            <div>
+              <span class="subhead-yi subhead-yi--light" style="font-size:17px;">Our Mission</span>
+              <p>Strategy, creative thinking, and digital execution working together so businesses become more visible, relevant, and ready for sustainable growth.</p>
+            </div>
+          </div>
+        </div>
+        <div class="reel-card">
+          <button class="reel-play js-open-modal" type="button" aria-label="Inquire about YUGAM">&#9654;</button>
+          <strong style="font-family:var(--font-head);font-size:18px;">YUGAM Story</strong>
+          <span class="subhead-yi subhead-yi--light" style="font-size:15px;">MAKE YOUR NEXT ERA.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Single-Open FAQ Accordion -->
+  <section class="sec-white" id="faq" aria-labelledby="faqHeading">
+    <div class="container">
+      <div class="sec-header">
+        <span class="subhead-yi">Common questions answered clearly.</span>
+        <h2 class="section-title" id="faqHeading">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" name="yugam-faq" open>
+          <summary>What exactly does YUGAM do?<svg class="faq-chev" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="faq-answer">YUGAM is a Jaipur-based business growth agency, consultancy, and technology product venture combining social media, video/photo production, advertising, SEO, websites, and growth strategy under one roof.</div>
+        </details>
+        <details class="faq-item" name="yugam-faq">
+          <summary>How does combining an agency, consultancy, and product team help my business?<svg class="faq-chev" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="faq-answer">Instead of disconnected freelancers, your strategy, content shoots, advertising, and web technology are planned together around your business stage and audience.</div>
+        </details>
+        <details class="faq-item" name="yugam-faq">
+          <summary>Do you handle both creative shoots/reels and web development?<svg class="faq-chev" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="faq-answer">Yes. Our capabilities span reels and product shoots, post-production editing, social media design, Meta/Google Ads, SEO, and custom websites or e-commerce builds.</div>
+        </details>
+        <details class="faq-item" name="yugam-faq">
+          <summary>Do you work only in Jaipur or across India?<svg class="faq-chev" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="faq-answer">We are based in Jaipur, Rajasthan, with direct in-person collaboration locally and an operating ambition to serve growing businesses across India.</div>
+        </details>
+        <details class="faq-item" name="yugam-faq">
+          <summary>How are project scope, deliverables, and pricing decided?<svg class="faq-chev" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="faq-answer">Every engagement begins with a conversation and digital audit, followed by a customised proposal specifying deliverables, timelines, revision limits, and commercials before work starts.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11A. Closing CTA with Simple Animated Jaipur Architecture -->
+  <section class="closing-cta" id="closingCta">
+    <svg class="floral-ornament floral-ornament--fast sec-floral-tr" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="5" stroke="#4752A2" stroke-width="1.5"/><path d="M28 4C31 12 31 18 28 22C25 18 25 12 28 4ZM28 52C31 44 31 38 28 34C25 38 25 44 28 52ZM4 28C12 25 18 25 22 28C18 31 12 31 4 28ZM52 28C44 25 38 25 34 28C38 31 44 31 52 28Z" stroke="#4752A2" stroke-width="1.4"/>
+    </svg>
+    <div class="container closing-inner">
+      <h2 class="section-title">Let's Shape Your Next Era Together.</h2>
+      <p class="subhead-yi" style="color:var(--muted);">Jaipur, Rajasthan &mdash; serving ambitious businesses across India.</p>
+      <button class="btn btn--royal js-open-modal" type="button">Start a Conversation &gt;</button>
+    </div>
+
+    <div class="jaipur-arch-scene" aria-hidden="true">
+      <svg class="jaipur-skyline-svg" viewBox="0 0 1440 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Left Simple Jaipur Architecture -->
+        <path class="arch-stroke" d="M0 218H360" stroke="#4752A2" stroke-width="1.6"/>
+        <path class="arch-stroke" d="M24 218V100H96V218" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke" d="M24 100C24 72 46 58 60 42C74 58 96 72 96 100" stroke="#1C1C38" stroke-width="1.6"/>
+        <path class="arch-stroke sky-lantern" d="M46 218V156C46 146 54 138 60 132C66 138 74 146 74 156V218" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke" d="M118 218V128H206V218" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke" d="M118 128C118 102 142 88 162 72C182 88 206 102 206 128" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke sky-lantern" d="M148 218V170C148 160 155 154 162 148C169 154 176 160 176 170V218" stroke="#1C1C38" stroke-width="1.4"/>
+        <path class="arch-stroke" d="M226 218V156H296V218" stroke="#4752A2" stroke-width="1.3" stroke-opacity="0.75"/>
+        <path class="arch-stroke" d="M226 156C226 138 244 126 261 114C278 126 296 138 296 156" stroke="#4752A2" stroke-width="1.3" stroke-opacity="0.75"/>
+        <path class="sky-bird" d="M220 42C226 36 233 36 238 41C243 36 250 36 256 42" stroke="#4752A2" stroke-width="1.5" stroke-linecap="round"/>
+
+        <!-- Right Simple Jaipur Architecture -->
+        <path class="arch-stroke" d="M1080 218H1440" stroke="#4752A2" stroke-width="1.6"/>
+        <path class="arch-stroke" d="M1344 218V100H1416V218" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke" d="M1344 100C1344 72 1366 58 1380 42C1394 58 1416 72 1416 100" stroke="#1C1C38" stroke-width="1.6"/>
+        <path class="arch-stroke sky-lantern" d="M1366 218V156C1366 146 1374 138 1380 132C1386 138 1394 146 1394 156V218" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke" d="M1234 218V128H1322V218" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke" d="M1234 128C1234 102 1258 88 1278 72C1298 88 1322 102 1322 128" stroke="#4752A2" stroke-width="1.5"/>
+        <path class="arch-stroke sky-lantern" d="M1264 218V170C1264 160 1271 154 1278 148C1285 154 1292 160 1292 170V218" stroke="#1C1C38" stroke-width="1.4"/>
+        <path class="arch-stroke" d="M1144 218V156H1214V218" stroke="#4752A2" stroke-width="1.3" stroke-opacity="0.75"/>
+        <path class="arch-stroke" d="M1144 156C1144 138 1162 126 1179 114C1196 126 1214 138 1214 156" stroke="#4752A2" stroke-width="1.3" stroke-opacity="0.75"/>
+        <path class="sky-bird" d="M1182 48C1188 42 1195 42 1200 47C1205 42 1212 42 1218 48" stroke="#4752A2" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 11B. Inquiry Strip (#4752A2) -->
+  <section class="inquiry-strip">
+    <div class="container inquiry-inner">
+      <div>
+        <h3 style="font-size:22px;">Have a project or idea in mind?</h3>
+        <p style="font-size:14px;color:var(--light-muted);">Write to contactus@yugam.co.in or drop your email for a callback.</p>
+      </div>
+      <form class="inquiry-form" id="stripForm">
+        <input class="inquiry-input" type="email" required placeholder="Enter your work email" aria-label="Work email" />
+        <button class="btn btn--navy" type="submit" id="stripSubmitBtn">Request Callback</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 11C. Footer (#1C1C38) -->
+  <footer class="site-footer">
+    <svg class="floral-ornament sec-floral-tr sec-floral-light" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+      <circle cx="28" cy="28" r="5" stroke="#FFFFFF" stroke-width="1.5"/><path d="M28 4C31 12 31 18 28 22C25 18 25 12 28 4ZM28 52C31 44 31 38 28 34C25 38 25 44 28 52ZM4 28C12 25 18 25 22 28C18 31 12 31 4 28ZM52 28C44 25 38 25 34 28C38 31 44 31 52 28Z" stroke="#FFFFFF" stroke-width="1.4"/>
+    </svg>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <svg width="136" height="28" viewBox="0 0 156 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom:14px;" role="img" aria-label="YUGAM">
+            <path d="M2 3H8.5L14 14.5L19.5 3H26L17 20V29H11V20L2 3Z" fill="#FFFFFF"/>
+            <path d="M32 3H38V19C38 22.3 40.2 24.3 43.5 24.3C46.8 24.3 49 22.3 49 19V3H55V19.2C55 25.6 50.3 29.6 43.5 29.6C36.7 29.6 32 25.6 32 19.2V3Z" fill="#4752A2"/>
+            <path d="M75.5 2.5C80.5 2.5 84.3 4.6 86.3 8.1L81.2 11C80 9 78 7.9 75.4 7.9C70.9 7.9 67.8 11.2 67.8 16C67.8 20.9 70.9 24.2 75.5 24.2C79.4 24.2 81.9 22.1 82.4 19H75.2V14.2H88.3V17C88.3 24.7 83.2 29.6 75.4 29.6C67.4 29.6 61.6 24.1 61.6 16C61.6 7.9 67.5 2.5 75.5 2.5Z" fill="#FFFFFF"/>
+            <path d="M105.5 2.5L119.5 29H112.8L105.5 14.2L98.2 29H91.5L105.5 2.5Z" fill="#4752A2"/>
+            <path d="M105.5 21.5L109.2 29H101.8L105.5 21.5Z" fill="#FFFFFF"/>
+            <path d="M125 3H132.5L139.5 18.8L146.5 3H154V29H148.2V13.2L141.4 27.6H137.6L130.8 13.2V29H125V3Z" fill="#FFFFFF"/>
+          </svg>
+          <p style="font-size:13.5px;color:#B2B7D6;max-width:280px;">Business growth agency, consultancy &amp; technology product venture based in Jaipur, Rajasthan.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">About YUGAM</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ventures</h4>
+          <ul>
+            <li><a href="#ventures">Khaan Paan</a></li>
+            <li><a href="#ventures">Midbench</a></li>
+            <li><a href="#ventures">Gathbandhan AI</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contactus@yugam.co.in">contactus@yugam.co.in</a></li>
+            <li>yugam.co.in</li>
+            <li>Jaipur, Rajasthan, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>&copy; 2026 YUGAM. All rights reserved.</span>
+        <span class="subhead-yi subhead-yi--light" style="font-size:15px;">MAKE YOUR NEXT ERA.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent Floating Quick-Chat FAB -->
+  <button class="chat-fab js-open-modal" type="button" aria-label="Start a conversation">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 11.5C21 16.2 16.9 20 12 20C10.4 20 8.9 19.6 7.6 18.9L3 20L4.2 15.8C3.4 14.5 3 13.1 3 11.5C3 6.8 7.1 3 12 3C16.9 3 21 6.8 21 11.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Project Inquiry Modal -->
+  <dialog class="yugam-modal" id="inquiryModal" closedby="any" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <div>
+        <span class="subhead-yi subhead-yi--light" style="font-size:16px;">YUGAM &bull; Jaipur</span>
+        <h3 id="modalTitle" style="font-size:22px;margin-top:4px;">Start a Conversation</h3>
+      </div>
+      <button class="modal-close" type="button" id="closeModal" aria-label="Close">&times;</button>
+    </div>
+    <form class="modal-body" id="modalForm">
+      <input class="modal-field" type="text" required autofocus placeholder="Your Name / Business Name" />
+      <input class="modal-field" type="email" required placeholder="Work Email or Phone" />
+      <textarea class="modal-field" rows="3" required placeholder="What are you looking to build or grow?"></textarea>
+      <button class="btn btn--navy" type="submit" style="width:100%;">Send Project Brief &gt;</button>
+      <p class="modal-status" id="modalStatus">Thank you! Inquiry captured — we respond via contactus@yugam.co.in.</p>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
