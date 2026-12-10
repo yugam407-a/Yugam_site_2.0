@@ -171,7 +171,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); letter-spacing: -0.015em; }
   background: var(--royal);
   color: var(--white);
   padding-top: 128px;
-  padding-bottom: 180px;
+  padding-bottom: 224px;
   overflow: hidden;
 }
 .hero-arch-bg {
@@ -352,7 +352,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); letter-spacing: -0.015em; }
   line-height: 0;
   pointer-events: none;
 }
-.hero-scallop svg { width: 100%; height: 64px; display: block; }
+.hero-scallop svg { width: 100%; height: 40px; display: block; }
 
 /* Sections on Pure White (30%) */
 .sec-white { background: var(--white); padding: 92px 0; position: relative; overflow: hidden; }
@@ -371,7 +371,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); letter-spacing: -0.015em; }
 .sec-royal .sec-desc { color: #E8EBFF; }
 
 /* 3. Brand Essence U/A + 3 Roles */
-.about-sec { padding-top: 160px; }
+.about-sec { padding-top: 100px; }
 .ua-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
