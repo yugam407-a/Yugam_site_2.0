@@ -1,3 +1,7 @@
+// Email delivery config (Web3Forms) — generate a free Access Key bound to info@yugam.co.in at https://web3forms.com
+const WEB3FORMS_ACCESS_KEY = '08e7d293-faa8-4dd4-b55e-06f2c39e0d0e';
+const INQUIRY_RECIPIENT = 'info@yugam.co.in';
+
 const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // 0. Sticky Navbar Scroll Morph (scrollY > 50) + Mobile Drawer
@@ -296,11 +300,86 @@ if (!('closedBy' in HTMLDialogElement.prototype)) {
   modal.addEventListener('pointerup', e => { if (pressedOutside && outside(e, modal)) modal.close(); });
 }
 modal.addEventListener('close', () => { modal.returnValue = ''; });
-document.querySelectorAll('.js-open-modal').forEach(btn => btn.addEventListener('click', () => modal.showModal()));
+const modalForm = document.getElementById('modalForm');
+const modalSubmitBtn = document.getElementById('modalSubmitBtn');
+const modalStatus = document.getElementById('modalStatus');
+const defaultSubmitLabel = modalSubmitBtn.textContent;
+let isSubmitting = false;
+
+const setModalStatus = (type, text) => {
+  modalStatus.className = type ? `modal-status is-${type}` : 'modal-status';
+  modalStatus.textContent = text;
+};
+
+document.querySelectorAll('.js-open-modal').forEach(btn => btn.addEventListener('click', () => {
+  if (!isSubmitting) setModalStatus('', '');
+  modal.showModal();
+}));
 document.getElementById('closeModal').addEventListener('click', () => modal.close());
-document.getElementById('modalForm').addEventListener('submit', e => {
+
+modalForm.addEventListener('submit', async e => {
   e.preventDefault();
-  document.getElementById('modalStatus').style.display = 'block';
+  if (isSubmitting) return;
+
+  const formData = new FormData(modalForm);
+  const name = String(formData.get('name') || '').trim();
+  const contact = String(formData.get('contact') || '').trim();
+  const brief = String(formData.get('brief') || '').trim();
+
+  const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
+  const isPhone = contact.replace(/\D/g, '').length >= 7;
+  if (name.length < 2 || (!isEmail && !isPhone) || brief.length < 2) {
+    setModalStatus('error', 'Please enter your name, a valid email or phone number, and a brief project note.');
+    return;
+  }
+
+  const accessKey = window.YUGAM_WEB3FORMS_KEY || WEB3FORMS_ACCESS_KEY;
+  if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+    setModalStatus('error', `Form key not configured yet. Add your Web3Forms key in script.js or email ${INQUIRY_RECIPIENT} directly.`);
+    return;
+  }
+
+  isSubmitting = true;
+  modalSubmitBtn.disabled = true;
+  modalSubmitBtn.setAttribute('aria-busy', 'true');
+  modalSubmitBtn.textContent = 'Sending Brief...';
+  setModalStatus('', '');
+
+  try {
+    const payload = {
+      access_key: accessKey,
+      subject: `New YUGAM Project Brief from ${name}`,
+      from_name: 'YUGAM Website',
+      name,
+      contact,
+      brief,
+      message: brief
+    };
+    if (isEmail) {
+      payload.email = contact;
+      payload.replyto = contact;
+    }
+
+    const response = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || !result.success) {
+      throw new Error(result.message || 'Delivery failed.');
+    }
+
+    modalForm.reset();
+    setModalStatus('success', `Thank you! Your project brief has been sent to ${INQUIRY_RECIPIENT}.`);
+  } catch (err) {
+    setModalStatus('error', `Could not send your brief right now (${err.message}). Please try again or email ${INQUIRY_RECIPIENT}.`);
+  } finally {
+    isSubmitting = false;
+    modalSubmitBtn.disabled = false;
+    modalSubmitBtn.removeAttribute('aria-busy');
+    modalSubmitBtn.textContent = defaultSubmitLabel;
+  }
 });
 document.getElementById('stripForm').addEventListener('submit', e => {
   e.preventDefault();

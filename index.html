@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
 
@@ -556,7 +556,7 @@
     <div class="container inquiry-inner">
       <div>
         <h3 style="font-size:22px;">Have a project or idea in mind?</h3>
-        <p style="font-size:14px;color:var(--light-muted);">Write to contactus@yugam.co.in or drop your email for a callback.</p>
+        <p style="font-size:14px;color:var(--light-muted);">Write to info@yugam.co.in or drop your email for a callback.</p>
       </div>
       <form class="inquiry-form" id="stripForm">
         <input class="inquiry-input" type="email" required placeholder="Enter your work email" aria-label="Work email" />
@@ -603,7 +603,7 @@
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
-            <li><a href="mailto:contactus@yugam.co.in">contactus@yugam.co.in</a></li>
+            <li><a href="mailto:info@yugam.co.in">info@yugam.co.in</a></li>
             <li>yugam.co.in</li>
             <li>Jaipur, Rajasthan, India</li>
           </ul>
@@ -631,14 +631,14 @@
       <button class="modal-close" type="button" id="closeModal" aria-label="Close">&times;</button>
     </div>
     <form class="modal-body" id="modalForm">
-      <input class="modal-field" type="text" required autofocus placeholder="Your Name / Business Name" />
-      <input class="modal-field" type="email" required placeholder="Work Email or Phone" />
-      <textarea class="modal-field" rows="3" required placeholder="What are you looking to build or grow?"></textarea>
-      <button class="btn btn--navy" type="submit" style="width:100%;">Send Project Brief &gt;</button>
-      <p class="modal-status" id="modalStatus">Thank you! Inquiry captured — we respond via contactus@yugam.co.in.</p>
+      <input class="modal-field" type="text" name="name" required minlength="2" autocomplete="name" autofocus placeholder="Your Name / Business Name" aria-label="Your Name or Business Name" />
+      <input class="modal-field" type="text" name="contact" required minlength="5" placeholder="Work Email or Phone" aria-label="Work Email or Phone" />
+      <textarea class="modal-field" name="brief" rows="3" required minlength="2" placeholder="What are you looking to build or grow?" aria-label="What are you looking to build or grow?"></textarea>
+      <button class="btn btn--navy" id="modalSubmitBtn" type="submit" style="width:100%;">Send Project Brief &gt;</button>
+      <p class="modal-status" id="modalStatus" role="status" aria-live="polite"></p>
     </form>
   </dialog>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

@@ -1051,7 +1051,15 @@ dialog.yugam-modal::backdrop {
   font-family: var(--font-body);
   font-size: 14px;
 }
-.modal-status { font-size: 13.5px; color: var(--royal); font-weight: 600; display: none; }
+.btn:disabled {
+  opacity: 0.68;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+.modal-status { font-size: 13.5px; color: var(--royal); font-weight: 600; display: none; line-height: 1.45; }
+.modal-status.is-success { display: block; color: var(--royal); }
+.modal-status.is-error { display: block; color: #B91C1C; }
 
 /* Adaptive Pointer Glow (Light Blue on Light Surfaces, White/Cool-Grey on Dark/Royal Surfaces) */
 .pointer-glow {
