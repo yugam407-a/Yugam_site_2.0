@@ -27,12 +27,12 @@ if (mobileMenuBtn && mobileDrawer) {
 
 // 1. Hero Circular 6-Service Orbit Wheel (step-rotate every 3s, labels stay upright via translate3d)
 const orbitTitles = [
-  'Web & Tech Development',
-  'Digital Ads & SEO',
-  'Branding & Identity',
-  'Business Consultancy',
-  'Video & Photo Production',
-  'Social Media Management'
+  'TURN ATTENTION INTO ENGAGEMENT.',
+  'MAKE YOUR BRAND STAND OUT.',
+  'TURN VISITORS INTO CUSTOMERS.',
+  'REACH MORE. GROW FASTER.',
+  'TURN BIG IDEAS INTO ACTION.',
+  'BUILD A BRAND THEY REMEMBER.'
 ];
 const orbitBadges = [...document.querySelectorAll('.orbit-badge')];
 const orbitRing = document.getElementById('orbitRing');
@@ -40,7 +40,7 @@ const orbitTitleEl = document.getElementById('orbitTitle');
 let orbitIndex = 0;
 
 function positionOrbit(activeIdx) {
-  const radius = 152;
+  const radius = 166;
   const rotationOffset = -activeIdx * 60;
   orbitRing.style.transform = `rotate(${rotationOffset}deg)`;
 
@@ -120,7 +120,6 @@ slider.addEventListener('pointerup', e => {
 
 // 3. Numbered Service Rows Floating Hover Preview w/ Smooth rAF Follow & Mouse Tilt (±4deg)
 const preview = document.getElementById('floatingPreview');
-const fpTag = document.getElementById('fpTag');
 const fpCaption = document.getElementById('fpCaption');
 let fpTargetX = 0, fpTargetY = 0, fpCurrX = 0, fpCurrY = 0, fpTilt = 0;
 let fpActive = false, fpRaf = 0;
@@ -154,7 +153,6 @@ function updatePreviewTarget(row, e, snap = false) {
 
 document.querySelectorAll('.service-row').forEach(row => {
   row.addEventListener('mouseenter', e => {
-    fpTag.textContent = row.dataset.tag;
     fpCaption.textContent = row.dataset.caption;
     fpActive = true;
     updatePreviewTarget(row, e, true);
@@ -166,56 +164,6 @@ document.querySelectorAll('.service-row').forEach(row => {
     preview.classList.remove('is-visible');
   });
 });
-
-// 4. Our Services 3-Slot Center-Focused Jharokha Carousel (5-node smooth transform + z-index)
-const jCards = [...document.querySelectorAll('#jStage .j-card')];
-const jStage = document.getElementById('jStage');
-let jIdx = 3;
-
-function syncJharokhaHeight() {
-  let maxH = 0;
-  jCards.forEach(c => { maxH = Math.max(maxH, c.offsetHeight); });
-  if (maxH > 0) jStage.style.minHeight = `${maxH + 36}px`;
-}
-
-function renderJharokha() {
-  const total = jCards.length;
-  jCards.forEach((card, i) => {
-    const diff = (i - jIdx + total) % total;
-    let pos = 'off-right';
-    if (diff === 0) pos = 'center';
-    else if (diff === total - 1) pos = 'left';
-    else if (diff === 1) pos = 'right';
-    else if (diff === total - 2) pos = 'off-left';
-    card.dataset.pos = pos;
-    card.classList.toggle('is-center', pos === 'center');
-  });
-}
-
-renderJharokha();
-syncJharokhaHeight();
-window.addEventListener('resize', syncJharokhaHeight, { passive: true });
-
-let jTimer = null;
-const startJ = () => {
-  if (prefersReduced) return;
-  clearInterval(jTimer);
-  jTimer = setInterval(() => { jIdx = (jIdx + 1) % jCards.length; renderJharokha(); }, 3500);
-};
-startJ();
-document.getElementById('jPrev').addEventListener('click', () => { jIdx = (jIdx - 1 + jCards.length) % jCards.length; renderJharokha(); startJ(); });
-document.getElementById('jNext').addEventListener('click', () => { jIdx = (jIdx + 1) % jCards.length; renderJharokha(); startJ(); });
-jCards.forEach((card, i) => {
-  card.addEventListener('click', () => {
-    if (card.dataset.pos === 'left' || card.dataset.pos === 'right') {
-      jIdx = i;
-      renderJharokha();
-      startJ();
-    }
-  });
-});
-document.getElementById('jharokhaCarousel').addEventListener('mouseenter', () => clearInterval(jTimer));
-document.getElementById('jharokhaCarousel').addEventListener('mouseleave', startJ);
 
 // 5. Technology Product Portfolio — 3-Card Carousel (3-col desktop, 1-col mobile, 4s auto-advance)
 const venturesCarousel = document.getElementById('venturesCarousel');
@@ -386,59 +334,139 @@ document.getElementById('stripForm').addEventListener('submit', e => {
   document.getElementById('stripSubmitBtn').textContent = 'Callback Requested ✓';
 });
 
-// 9. Adaptive Pointer Glow (Light Blue on Light Surfaces, White/Cool-Grey on Dark/Royal Surfaces)
+// 9. Dual-Element Custom Cursor (Fine Pointer Desktop + Non-Reduced Motion)
 if (!prefersReduced && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-  const glow = document.createElement('div');
-  glow.className = 'pointer-glow';
-  glow.setAttribute('aria-hidden', 'true');
-  document.body.appendChild(glow);
+  const dot = document.createElement('div');
+  dot.className = 'custom-cursor-dot';
+  dot.setAttribute('aria-hidden', 'true');
+  dot.innerHTML = '<span class="custom-cursor-dot-core"></span>';
 
+  const ring = document.createElement('div');
+  ring.className = 'custom-cursor-ring';
+  ring.setAttribute('aria-hidden', 'true');
+  ring.innerHTML = '<span class="custom-cursor-ring-core"></span>';
+
+  document.body.append(ring, dot);
+  document.documentElement.classList.add('has-custom-cursor');
+
+  const interactiveSelector = 'a, button, [role="button"], input, textarea, select, summary';
   const surfaceSelector = [
-    '.ua-card', '.ind-card', '.venture-card--light', '.j-card:not(.is-center)',
-    '.modal-body', '.sec-white', '.sec-soft', '.closing-cta',
-    '.j-card.is-center', '.scallop-badge', '.venture-card:not(.venture-card--light)',
-    '.vision-inset', '.reel-card', '.floating-preview', '.orbit-center', '.orbit-badge.is-active',
-    '.modal-head', '.hero', '.sec-royal', '.vision-band', '.inquiry-strip', '.site-footer', '.site-header'
+    '.move-card--light', '.ind-card', '.venture-card--light',
+    '.orbit-badge:not(.is-active)', '.btn--white', '.sec-white', '.sec-soft', '.closing-cta',
+    '.move-card--dark', '.scallop-badge', '.venture-card:not(.venture-card--light)',
+    '.vision-inset', '.reel-card', '.orbit-center', '.orbit-badge.is-active',
+    '.btn--navy', '.btn--royal', '.hero', '.hero-ticker', '.sec-royal', '.vision-band', '.inquiry-strip', '.site-footer', '.site-header'
   ].join(',');
+  const lightSurfaceClasses = ['move-card--light', 'ind-card', 'venture-card--light', 'btn--white', 'sec-white', 'sec-soft', 'closing-cta'];
+  const DOT_LERP = 0.4;
+  const RING_LERP = 0.135;
 
-  const darkMatches = new Set([
-    'j-card', 'scallop-badge', 'venture-card', 'vision-inset', 'reel-card',
-    'floating-preview', 'orbit-center', 'orbit-badge', 'modal-head',
-    'hero', 'sec-royal', 'vision-band', 'inquiry-strip', 'site-footer', 'site-header'
-  ]);
+  let hasMoved = false;
+  let targetX = -100;
+  let targetY = -100;
+  let dotX = -100;
+  let dotY = -100;
+  let ringX = -100;
+  let ringY = -100;
+  let cursorRaf = 0;
 
-  let gx = -999, gy = -999, rafId = 0;
-  const updateGlow = () => {
-    rafId = 0;
-    glow.style.transform = `translate3d(${gx}px, ${gy}px, 0)`;
-    const hit = document.elementFromPoint(gx, gy);
-    const surface = hit ? hit.closest(surfaceSelector) : null;
-    let isDark = false;
-    if (surface) {
-      if (
-        surface.classList.contains('ua-card') ||
-        surface.classList.contains('ind-card') ||
-        surface.classList.contains('venture-card--light') ||
-        (surface.classList.contains('j-card') && !surface.classList.contains('is-center')) ||
-        surface.classList.contains('modal-body') ||
-        surface.classList.contains('sec-white') ||
-        surface.classList.contains('sec-soft') ||
-        surface.classList.contains('closing-cta')
-      ) {
-        isDark = false;
-      } else {
-        isDark = [...darkMatches].some(cls => surface.classList.contains(cls));
-      }
-    }
-    glow.classList.toggle('is-dark', isDark);
+  const setCursorVisible = visible => {
+    dot.classList.toggle('is-visible', visible);
+    ring.classList.toggle('is-visible', visible);
   };
 
-  window.addEventListener('pointermove', e => {
-    gx = e.clientX;
-    gy = e.clientY;
-    glow.classList.add('is-visible');
-    if (!rafId) rafId = requestAnimationFrame(updateGlow);
-  }, { passive: true });
+  const setCursorHover = hovering => {
+    dot.classList.toggle('is-hovering', hovering);
+    ring.classList.toggle('is-hovering', hovering);
+  };
 
-  document.addEventListener('pointerleave', () => glow.classList.remove('is-visible'));
+  const setCursorTone = (target, clientY) => {
+    const surface = target instanceof Element ? target.closest(surfaceSelector) : null;
+    let isDark = false;
+    if (surface) {
+      const belowHeroFold = surface.classList.contains('hero') && clientY > surface.getBoundingClientRect().bottom;
+      const isLightException =
+        belowHeroFold ||
+        lightSurfaceClasses.some(cls => surface.classList.contains(cls)) ||
+        (surface.classList.contains('orbit-badge') && !surface.classList.contains('is-active'));
+      isDark = !isLightException;
+    }
+    dot.classList.toggle('is-on-dark', isDark);
+    ring.classList.toggle('is-on-dark', isDark);
+  };
+
+  const renderCursor = () => {
+    cursorRaf = 0;
+    dotX += (targetX - dotX) * DOT_LERP;
+    dotY += (targetY - dotY) * DOT_LERP;
+    ringX += (targetX - ringX) * RING_LERP;
+    ringY += (targetY - ringY) * RING_LERP;
+
+    dot.style.transform = `translate3d(${dotX.toFixed(2)}px, ${dotY.toFixed(2)}px, 0)`;
+    ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0)`;
+
+    const dotDone = Math.abs(targetX - dotX) < 0.08 && Math.abs(targetY - dotY) < 0.08;
+    const ringDone = Math.abs(targetX - ringX) < 0.08 && Math.abs(targetY - ringY) < 0.08;
+    if (!dotDone || !ringDone) {
+      cursorRaf = requestAnimationFrame(renderCursor);
+    }
+  };
+
+  const onMouseMove = e => {
+    targetX = e.clientX;
+    targetY = e.clientY;
+    const insideModal = Boolean(e.target instanceof Element && e.target.closest('dialog:modal'));
+
+    if (!hasMoved) {
+      hasMoved = true;
+      dotX = targetX;
+      dotY = targetY;
+      ringX = targetX;
+      ringY = targetY;
+      dot.style.transform = `translate3d(${dotX}px, ${dotY}px, 0)`;
+      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0)`;
+    }
+
+    setCursorTone(e.target, e.clientY);
+    setCursorVisible(!insideModal);
+    if (!cursorRaf) cursorRaf = requestAnimationFrame(renderCursor);
+  };
+
+  const onMouseOver = e => {
+    const isInteractive = Boolean(e.target instanceof Element && e.target.closest(interactiveSelector));
+    setCursorHover(isInteractive);
+  };
+
+  const onMouseLeave = () => {
+    setCursorVisible(false);
+    setCursorHover(false);
+  };
+
+  const onMouseEnter = () => {
+    if (hasMoved) setCursorVisible(true);
+  };
+
+  const destroyCustomCursor = () => {
+    if (cursorRaf) {
+      cancelAnimationFrame(cursorRaf);
+      cursorRaf = 0;
+    }
+    document.removeEventListener('mousemove', onMouseMove);
+    document.removeEventListener('mouseover', onMouseOver);
+    document.removeEventListener('mouseleave', onMouseLeave);
+    document.removeEventListener('mouseenter', onMouseEnter);
+    window.removeEventListener('blur', onMouseLeave);
+    window.removeEventListener('pagehide', destroyCustomCursor);
+    document.documentElement.classList.remove('has-custom-cursor');
+    dot.remove();
+    ring.remove();
+  };
+
+  document.addEventListener('mousemove', onMouseMove, { passive: true });
+  document.addEventListener('mouseover', onMouseOver, { passive: true });
+  document.addEventListener('mouseleave', onMouseLeave);
+  document.addEventListener('mouseenter', onMouseEnter);
+  window.addEventListener('blur', onMouseLeave);
+  window.addEventListener('pagehide', destroyCustomCursor);
+  window.yugamDestroyCustomCursor = destroyCustomCursor;
 }
